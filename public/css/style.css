@@ -1,4 +1,4 @@
-/* BODY */
+﻿/* BODY */
 body {
     background: linear-gradient(120deg, #fceff9, #e0f7fa);
     font-family: 'Segoe UI', sans-serif;
@@ -39,3 +39,32 @@ body {
     color:white; border-radius:20px; padding:8px 20px; transition:all 0.3s;
 }
 .btn-pastel:hover { transform:translateY(-3px); box-shadow:0 6px 12px rgba(0,0,0,0.1);}
+
+
+/* NAVBAR */
+.pastel-nav {
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(10px);
+    border-radius: 50px; /* Lebih rounded */
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    /* Margin dihapus karena di-handle class utility di blade */
+    /* margin: 20px auto; */ 
+    width: fit-content;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    z-index: 1000;
+    left: 50%;
+    transform: translateX(-50%); /* Biar tetep di tengah saat fixed */
+    padding: 10px 30px !important;
+}
+.pastel-nav .nav-link {
+    color: #555;
+    font-weight: 600;
+    transition: color 0.3s;
+    position: relative;
+}
+.pastel-nav .nav-link:hover, .pastel-nav .nav-link.active {
+    color: #f497b6;
+}
+
