@@ -1,0 +1,41 @@
+/* BODY */
+body {
+    background: linear-gradient(120deg, #fceff9, #e0f7fa);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* HERO */
+.hero-section { padding:60px; border-radius:30px; animation: heroFloat 4s ease-in-out infinite; }
+.hero-title { font-size:2.5rem; font-weight:700; }
+.highlight { color:#f497b6; }
+.hero-sub { font-size:1.1rem; color:#555; }
+.hero-desc { color:#666; max-width:420px; }
+
+/* FOTO */
+.photo-wrapper {
+    width:260px; height:260px; margin:auto;
+    background: linear-gradient(135deg,#f6a6b2,#c3f0f7);
+    border-radius: 40% 60% 55% 45%;
+    padding:10px;
+    animation: photoFloat 4s ease-in-out infinite;
+}
+.photo-wrapper img { width:100%; height:100%; object-fit:cover; border-radius:40% 60% 55% 45%; }
+
+/* FLOAT KEYFRAMES */
+@keyframes heroFloat {0%{transform:translateY(0);}50%{transform:translateY(-8px);}100%{transform:translateY(0);}}
+@keyframes photoFloat {0%{transform:translateY(0);}50%{transform:translateY(-12px);}100%{transform:translateY(0);}}
+
+/* SLIDE UP */
+.animate-on-load, .animate-on-scroll {
+    opacity:0; transform:translateY(30px); transition: all 1s ease;
+}
+.animate-on-load.visible, .animate-on-scroll.visible {
+    opacity:1; transform:translateY(0);
+}
+
+/* BUTTON */
+.btn-pastel {
+    background-color: #f6a6b2;
+    color:white; border-radius:20px; padding:8px 20px; transition:all 0.3s;
+}
+.btn-pastel:hover { transform:translateY(-3px); box-shadow:0 6px 12px rgba(0,0,0,0.1);}
