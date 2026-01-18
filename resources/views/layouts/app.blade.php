@@ -18,11 +18,39 @@
         @yield('content')
     </div>
 
-    <footer class="text-center py-4 mt-5 text-muted">
-        <small>&copy; {{ date('Y') }} Ghaitsa | Built with Laravel 11 & Bootstrap 5</small>
-    </footer>
+    
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     @yield('scripts')
+   <!-- BACKGROUND MUSIC -->
+<audio id="bgMusic" loop>
+    <source src="{{ asset('audio/kasih.mp3') }}" type="audio/mpeg">
+</audio>
+
+<!-- MUSIC BUTTON -->
+<div id="musicBtn" class="music-btn">
+    🎵
+</div>
+
+<script>
+    const music = document.getElementById('bgMusic');
+    const btn = document.getElementById('musicBtn');
+
+    let playing = false;
+
+    btn.addEventListener('click', () => {
+        if (!playing) {
+            music.volume = 0.4;
+            music.play();
+            btn.classList.add('playing');
+            playing = true;
+        } else {
+            music.pause();
+            btn.classList.remove('playing');
+            playing = false;
+        }
+    });
+</script>
+
 </body>
 </html>

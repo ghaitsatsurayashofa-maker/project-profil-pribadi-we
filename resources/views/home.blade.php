@@ -9,11 +9,10 @@
     <div class="row align-items-center">
         <div class="col-md-6 text-center text-md-start">
             <h1 class="hero-title">
-                Hi, I’m <span class="highlight">Ghaitsa</span> 👋
+                Hi, I’m <span class="highlight">Ghaitsa</span> 
             </h1>
             <p class="hero-sub">
-                Mahasiswa Ilmu Komputer <br>
-                Semester 1 / 8
+                Universitas Djuanda <br>
             </p>
 
             <p class="hero-desc">
@@ -28,7 +27,7 @@
 
         <div class="col-md-6 text-center mt-4 mt-md-0">
             <div class="photo-wrapper float-anim">
-                <img src="{{ asset('images/profile.jpg') }}" alt="Foto Profil">
+                <img src="{{ asset('images/profil-pribadi.jpeg') }}" alt="Foto Profil">
             </div>
         </div>
     </div>
@@ -36,7 +35,7 @@
 
 {{-- SKILL PREVIEW --}}
 <section class="mt-5 slide-up">
-    <h4 class="fw-bold mb-3">✨ Skills Preview</h4>
+    <h4 class="fw-bold mb-3">Skills Preview</h4>
 
     <div class="skill-box">
         @if(isset($skills) && $skills->count() > 0)
@@ -51,11 +50,11 @@
 
 {{-- FUN FACT --}}
 <section class="mt-5 soft-card fade-in">
-    <h5 class="fw-bold">🌸 Fun Fact</h5>
+    <h5 class="fw-bold">Fun Fact</h5>
     <p class="mb-0">
         Saya tertarik dengan desain web, animasi UI, dan tampilan
         yang soft & nyaman dilihat.
     </p>
 </section>
-
+    
 @endsection
