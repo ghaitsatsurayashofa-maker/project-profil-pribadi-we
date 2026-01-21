@@ -27,7 +27,7 @@
 
         <div class="col-md-6 text-center mt-4 mt-md-0">
             <div class="photo-wrapper float-anim">
-                <img src="{{ asset('images/profil-pribadi.jpeg') }}" alt="Foto Profil">
+                <img src="{{ asset('images/profile.jpeg') }}" alt="Foto Profil">
             </div>
         </div>
     </div>
